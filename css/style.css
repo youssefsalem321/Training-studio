@@ -1,0 +1,278 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.carousel-item video {
+    position: relative;
+    z-index: -1;
+}
+
+
+.active-home {
+    color: #ED563B !important;
+}
+
+
+.navbar-section{
+    width: 100%;
+    background-color:#21252985 
+    
+}
+
+
+
+.nav-link{
+    color: white;
+    font-size: 13px;
+}
+
+.nav-link:hover{
+    color: #ED563B;
+}
+
+.button-signup{
+    background-color: #ED563B ;
+    color: #FFFFFF ;
+    border-radius: 0px;
+    font-size: 13px;
+}
+
+.button-signup:hover{
+    background-color:#ED563B;
+    color: white;
+    cursor: pointer;
+    
+}
+
+
+#bg-video{
+    filter: brightness(0.6) contrast(1.2);
+}
+
+.video-overlay {
+    filter: brightness(0.8) contrast(1.1);
+}
+
+
+.h33{
+    font-size: 18px;
+    color: white;
+}
+
+.h11{
+    color: white;
+}
+
+.h11 span{
+    /* font-size: 84px; */
+    color: #ED563B;
+}
+
+.navbar-brand span{
+    color:#ED563B;
+}
+
+.nav-link{
+    text-transform:uppercase;
+}
+
+.video-overlay.header-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-25%, -25%);
+    width: 100%; 
+    text-align: center; 
+}
+
+
+.main-banner {
+    height: 100vh; 
+    position: relative;
+    overflow: hidden;
+}
+
+.after-video {
+    background: #fff;
+    position: relative;
+    z-index: 1; 
+}
+
+
+.text-header{
+    margin-top: 180px;
+}
+
+.text-header span{
+    color: #ED563B;
+}
+
+.icon-wave{
+    color: #ED563B;
+    
+}
+
+.p1,.card-text{
+    font-size: 14px;
+    color: #7A7A7A;
+}
+
+.p-text{
+    color: #ED563B;
+    font-size: 13px;
+}
+
+.p1 span{
+    color: #007BFF;
+}
+
+.video-overlayyy {
+    background-color: rgba(35, 45, 57, 0.8);
+    
+}
+
+/* .carousel-item img{
+    width: 100%;
+} */
+
+.h2-text span{
+    color: #ED563B;
+}
+
+.img-fluid{
+    margin-left: 200px;
+}
+
+.card {
+  border: none !important;
+}
+
+
+
+
+.h111 span{
+    color: #ED563B;
+    
+}
+
+.active-home{
+    color: #ED563B;
+    cursor: pointer;
+}
+
+
+.a111{
+    color: #000000;
+}
+
+.a111:hover{
+    color: #ED563B;
+}
+
+
+
+.imgs-icons img{
+    margin-left: 30px;
+}
+
+
+.card-1{
+   /* border: 5px solid red; */
+   margin-left: 50px;
+   padding: 30px;
+   /* box-shadow:  5px 5px rgba(241, 0, 0, 0.341); */
+}
+
+
+.button-signup-11{
+    background-color: #ED563B ;
+    color: #FFFFFF ;
+    margin-left: -30px;
+}
+
+.p111{
+    font-size: 14px;
+    color: #7A7A7A;
+}
+
+.p1111{
+    color: white;
+}
+
+
+.box-1{
+    background-color: transparent !important;
+    color: white !important;
+}
+
+
+.p-12{
+    color: #ED563B;
+    font-size: 13px;
+}
+
+
+.fa-brands:hover{
+    color: #ED563B;
+    cursor: pointer;
+}
+
+
+/* Custom styles for form inputs */
+form input:focus,
+form textarea:focus {
+    
+    outline: none !important;
+
+  
+}
+
+.table{
+    margin-bottom: 35px;
+}
+
+
+
+.img-contact{
+    height: 600px;
+}
+
+
+
+
+
+p span{
+    color: #ED563B;
+    cursor: pointer;
+}
+
+.col-lg-12{
+    cursor: pointer;
+    font-size: 13px;
+}
+
+
+
+
+.text-nowrap {
+    white-space: normal !important;
+}
+
+
+
+.h11 {
+    white-space: nowrap; /* Forces the text to stay on one line */
+    font-size: 5vw;      /* Adjusts the font size based on the viewport width */
+}
+
+
+
+body{
+    background-color: white ;
+    font-family: 'Poppins', sans-serif;
+    height: 5700px;
+    overflow-x: hidden;
+}
+
